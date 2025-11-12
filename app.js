@@ -29,10 +29,10 @@ let verb = prompt("Verb");
 
 
 
- let story = `It was a ${schoolWeather} day in ${city}, ${state}. The birds were ${birdAction} and ${person} was ${personAction}. 
-Everyone was ${everyAction} until ${villainName} came along. ${villainName} was the clumsiest kid in town. 
-First, ${villainName} ${sillyVerb1} on a ${object}, then, ${sillyVerb2} down the stairs. 
-After that. the whole school ${verb} at him for the rest of the day`; 
+ let story = `It was a <strong>${schoolWeather}</strong> day in <strong>${city}</strong>, <strong>${state}</strong>. 
+ The birds were <strong>${birdAction}</strong> and <strong>${person}</strong> was <strong>${personAction}</strong>. Everyone was <strong>${everyAction}</strong> until 
+ <strong>${villainName}</strong> came along. <strong>${villainName}</strong> was the clumsiest kid in town. First, <strong>${villainName}</strong> <strong>${sillyVerb1}</strong>
+  on a <strong>${object}</strong>, then, <strong>${sillyVerb2}</strong> down the stairs. After that. the whole school <strong>${verb}</strong> at him for the rest of the day`; 
 
 
 
