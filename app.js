@@ -13,32 +13,30 @@
   - Write your own prompts and story!
 */
 
-/* 1) CREATE VARIABLES 
-   - Make one variable per word you need (e.g., a noun, a verb, an adjective, a place, a number, etc.)
-   - Use prompt() to ask the user for each word.
-   - EXAMPLE CATEGORIES (choose your own): noun1, adjective1, verbPast, place, animal, food
-   - Name variables clearly so you remember what each one is for.
-*/
 
-// let ________ = prompt("Ask the user for ________");
-// let ________ = prompt("Ask the user for ________");
-// (Add as many as your story needs)
+let schoolWeather = prompt("Adjective describing weather");
+let city = prompt("Name a city");
+let state = prompt("Name a state");
+let birdAction = prompt("Verb ending with ing");
+let person = prompt("Name a person");
+let personAction = prompt("Name a verb ending with ing");
+let everyAction = prompt("Verb");
+let villainName = prompt("Name a person");
+let sillyVerb1 = prompt("Verb in past tense");
+let object = prompt("Name an object");
+let sillyVerb2 = prompt("Verb in past tense");
+let verb = prompt("Verb");
 
-/* 2) BUILD YOUR STORY STRING
-   - Use a template literal: it starts and ends with backticks (the ` key).
-   - Insert variables with ${variableName} in your sentence.
-   - Keep it fun! Make sure your story uses ALL the variables you collected.
-*/
 
-// let story = `Write your story here using ${_____} and ${_____} etc.`;
 
-/* 3) DISPLAY THE STORY ON THE PAGE
-   - Select the element with id "madlib-output" using document.getElementById(...)
-   - Set its .innerHTML to your story variable from Step 2.
-   - Optional: include simple <strong> or <em> tags inside your story string for emphasis.
-*/
+ let story = `It was a ${schoolWeather} day in ${city}, ${state}. The birds were ${birdAction} and ${person} was ${personAction}. 
+Everyone was ${everyAction} until ${villainName} came along. ${villainName} was the clumsiest kid in town. 
+First, ${villainName} ${sillyVerb1} on a ${object}, then, ${sillyVerb2} down the stairs. 
+After that. the whole school ${verb} at him for the rest of the day`; 
 
-// document.getElementById("madlib-output").innerHTML = /* your story variable */ ;
+
+
+ document.getElementById("madlib-output").innerHTML =story ;
 
 /* 4) OPTIONAL POLISH
    - Add a title or intro line at the top of your story (still using the same innerHTML).
